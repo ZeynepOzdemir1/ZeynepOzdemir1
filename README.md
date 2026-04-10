@@ -1,16 +1,31 @@
-## Hi there 👋
+# Zeynep Özdemir — Senior Backend Developer
 
-<!--
-**ZeynepOzdemir1/ZeynepOzdemir1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Istanbul, Turkey
 
-Here are some ideas to get you started:
+Backend developer with 5+ years of experience in the .NET ecosystem. I build scalable, production-grade systems across fintech/crypto, e-commerce, HR tech, and healthcare — with a focus on clean, maintainable architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Throughout my career I've worked in corporate and freelance environments — most of my code lives in team or client repositories. Currently focused on production work. Public examples coming soon. 
+
+---
+
+## Tech Stack
+
+| Area | Technologies |
+|---|---|
+| Backend | C#, .NET Core, ASP.NET Core Web API, EF Core, MediatR, DDD |
+| Databases | MSSQL, PostgreSQL, Redis, MongoDB, Elasticsearch |
+| Messaging & Infra | Kafka, REST APIs, Docker, Git, CI/CD |
+| Testing | MSTest, NUnit, Moq |
+
+---
+
+## Focus Areas
+
+- Microservice architecture and event-driven systems
+- Modular monolith and layered architecture patterns
+- Clean Architecture and CQRS patterns
+- Financial transaction flows and high-throughput APIs
+- Domain-Driven Design
+
+---
+
